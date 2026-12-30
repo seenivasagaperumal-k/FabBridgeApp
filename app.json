@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "FabBridge",
+    "slug": "fabbridge-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "fabbridge",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fabbridge.mobile"
+    },
+    "android": {
+      "package": "com.fabbridge.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow FabBridge to access your photos to upload requirement drawings and product images.",
+          "cameraPermission": "Allow FabBridge to use the camera to photograph drawings and products."
+        }
+      ]
+    ]
+  }
+}
